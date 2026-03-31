@@ -1,4 +1,4 @@
-# prompt-finanças-iniciantes
+# prompt-educacao-iniciantes-inteligencia artificial
   
 📊 Miniguia de Estudos com IA — Finanças para Iniciantes
 🎯 Contexto e Objetivos
